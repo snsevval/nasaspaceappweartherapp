@@ -21,11 +21,11 @@
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: rgb(0, 3, 8);
 }
 
 .App-link {
-  color: #61dafb;
+  color: #02191f;
 }
 
 @keyframes App-logo-spin {
