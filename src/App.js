@@ -757,7 +757,7 @@ function App() {
       setGeminiResponse(text || 'Üzgünüm, boş yanıt döndü.');
     } catch (err) {
       console.error('Gemini API hatası:', err);
-      setGeminiResponse('Üzgünüm, öneriler alınırken bir hata oluştu: ' + err.message);
+      setGeminiResponse('Üzgünüm, öneriler alınırken bir hata oluştu: ' + err.message + ' Lütfen daha sonra tekrar deneyiniz!');
     } finally {
       setIsLoadingGemini(false);
     }
